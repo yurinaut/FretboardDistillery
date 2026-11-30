@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Build: 2.2.0 | 2026-11-30 -->
+<!-- Build: 2.2.3 | 2026-11-30 -->
 <html lang="en">
 <head>
 <!-- Google tag (gtag.js) -->
@@ -290,7 +290,7 @@ select:focus{outline:none;border-color:var(--accent-dim);}
   <div class="header">
     <h1>Fretboard Distillery</h1>
     <p>Transpose any song · Keep the shapes you love · Let the capo do the math</p>
-    <div class="version">v2.2</div>
+    <div class="version">v2.2.3</div>
     <div class="hamburger" id="hamburgerBtn">
       <span></span><span></span><span></span>
     </div>
@@ -318,7 +318,8 @@ select:focus{outline:none;border-color:var(--accent-dim);}
         <button class="btn btn-secondary btn-sm" id="guideClose">✕ Close</button>
       </div>
       <div class="guide-body">
-        <div class="guide-item"><div class="guide-label">Paste or Open a Song</div><div class="guide-desc">Paste chord/lyric text, open a file (.txt, .docx, .cho, .fba), or try the demo. Chords go on the line above lyrics.</div></div>
+        <div class="guide-item"><div class="guide-label">Paste or Open a Song</div><div class="guide-desc">Use <strong>📋 Paste</strong> for one-click clipboard import, paste chord/lyric text manually, or open a file (.txt, .docx, .cho, .fba). Content from tab sites is auto-cleaned. Chords go on the line above lyrics.</div></div>
+        <div class="guide-item"><div class="guide-label">⚡ Browser Extension</div><div class="guide-desc">Install the free Chrome/Edge extension to select chords on any website, right-click, and open them directly in Fretboard Distillery — no copy/paste needed.</div></div>
         <div class="guide-item"><div class="guide-label">Transpose with Shapes + Capo</div><div class="guide-desc">Pick the <strong>Sounding Key</strong> the audience hears, then the <strong>Shape Key</strong> your fingers play. Capo auto-calculates. Or nudge capo manually.</div></div>
         <div class="guide-item"><div class="guide-label">♯ Nashville Numbers</div><div class="guide-desc">Toggle to replace chords with scale-degree numbers (1, 4, 5⁻, etc.). Numbers stay the same in every key. Full NNS reference table in the ☰ menu.</div></div>
         <div class="guide-item"><div class="guide-label">✎ Edit Chord Positions</div><div class="guide-desc">Click the button, click any chord, then <strong>arrow keys</strong> or <strong>Space/Backspace</strong> to slide it over the correct syllable.</div></div>
@@ -342,7 +343,7 @@ select:focus{outline:none;border-color:var(--accent-dim);}
         <div class="guide-item" style="border-left-color:var(--key-color);">
           <div class="guide-label" style="color:var(--key-color);">Getting Started</div>
           <div class="guide-desc">
-            <strong>1.</strong> Paste your chord sheet into the input area, or open a file (.txt, .docx, .cho).<br>
+            <strong>1.</strong> Click <strong>📋 Paste</strong> for one-click clipboard import, paste manually, or open a file (.txt, .docx, .cho). Or use the <strong>browser extension</strong> to send chords from any site.<br>
             <strong>2.</strong> Click <strong>Parse & Load Song</strong>.<br>
             <strong>3.</strong> Pick your favorite chord shapes under <strong>Play Shapes In</strong>.<br>
             <strong>4.</strong> Adjust the <strong>Sounding Key</strong> to match the song — the capo calculates for you.<br>
@@ -414,6 +415,10 @@ select:focus{outline:none;border-color:var(--accent-dim);}
       <div class="perf-cd-number" id="perfCdNumber">10</div>
       <div class="perf-cd-label">Get ready...</div>
     </div>
+  </div>
+
+  <div class="extension-banner" style="text-align:center;padding:10px 16px;margin-bottom:16px;border:1px solid var(--border-light);border-radius:var(--radius);background:#453d34;">
+    <span style="font-size:0.85rem;color:var(--text-dim);">⚡ <strong style="color:var(--text);">One-click import</strong> — Select chords on any site, right-click, Open in FD. <a href="#" class="extensionLink footer-link" target="_blank" style="font-weight:600;color:var(--accent);text-decoration:none;">Get the browser extension</a></span>
   </div>
 
   <!-- INPUT SECTION -->
@@ -537,13 +542,14 @@ That saved a wretch like me"></textarea>
     <div class="how-it-works" id="mathExplain"></div>
   </div>
 
-  <div class="extension-banner" style="text-align:center;padding:10px 16px;margin-top:30px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-card);">
-    <span style="font-size:0.85rem;color:var(--text-dim);">⚡ <strong>One-click import</strong> — Select chords on any site, right-click, done. <a href="#" id="extensionLink" class="footer-link" target="_blank" style="font-weight:600;">Get the browser extension</a></span>
+  <div class="extension-banner" style="text-align:center;padding:10px 16px;margin-top:30px;border:1px solid var(--border-light);border-radius:var(--radius);background:#453d34;">
+    <span style="font-size:0.85rem;color:var(--text-dim);">⚡ <strong style="color:var(--text);">One-click import</strong> — Select chords on any site, right-click, Open in FD. <a href="#" class="extensionLink footer-link" target="_blank" style="font-weight:600;color:var(--accent);text-decoration:none;">Get the browser extension</a></span>
   </div>
 
   <footer class="app-footer">
-    <p>Released by <strong>Michael Bryant</strong> | Version 2.2</p>
+    <p>Released by <strong>Michael Bryant</strong> | Version 2.2.3</p>
     <p>This work is supported by users like you. If you found this helpful, please consider <a href="https://ko-fi.com/fretboarddistillery" class="footer-link" target="_blank">leaving a tip or donating here</a>.</p>
+    <p><a href="privacy.html" class="footer-link">Privacy Policy</a></p>
   </footer>
 </div>
 
