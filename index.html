@@ -1,7 +1,7 @@
 <!DOCTYPE html>
+<!-- Build: 2.2.0 | 2026-11-30 -->
 <html lang="en">
 <head>
-<!-- Build: 2.2.2 | 2026-04-17 -->
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2TMMRX7NB6"></script>
 <script>
@@ -14,19 +14,18 @@
   
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Free browser-based guitar transposition tool with capo calculator. Choose your preferred chord shapes, set your key, and the capo calculates automatically. Features Nashville Number System, chord diagrams, barre chord alternatives, simplified voicings, beginner guitar theory lessons, auto-scroll performance mode with metronome, sparse chord charts, and smart print preview.">
-<meta name="keywords" content="guitar transposer, capo calculator, chord transposition, Nashville Number System, guitar chord shapes, chord chart, guitar tool, sparse chord chart, performance mode, barre chord alternatives, simplified chords, guitar theory for beginners, learn guitar chords, easy guitar chords, acoustic guitar, worship guitar">
+<meta name="description" content="Free browser-based guitar transposition tool. Choose your preferred chord shapes, set your key, and the capo calculates automatically. Features Nashville Number System, chord diagrams, simplified voicings, auto-scroll performance mode with metronome, sparse chord charts, and smart print preview.">
+<meta name="keywords" content="guitar transposer, capo calculator, chord transposition, Nashville Number System, guitar chord shapes, chord chart, guitar tool, sparse chord chart, performance mode, worship guitar, acoustic guitar">
 <meta name="author" content="Michael Bryant">
 <meta property="og:title" content="Fretboard Distillery — Free Guitar Transposer with Capo Calculator">
-<meta property="og:description" content="Transpose any song, keep the chord shapes you love, and let the capo do the math. Includes beginner theory lessons, barre chord alternatives, and performance mode. Free, no install, works in any browser.">
+<meta property="og:description" content="Transpose any song, keep the chord shapes you love, and let the capo do the math. Free, no install, works in any browser.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fretboarddistillery.com">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Fretboard Distillery — Free Guitar Transposer">
-<meta name="twitter:description" content="Transpose any song, keep the chord shapes you love, and let the capo do the math. Free with beginner theory lessons.">
+<meta name="twitter:description" content="Transpose any song, keep the chord shapes you love, and let the capo do the math.">
   
 <title>Fretboard Distillery — Free Guitar Transposer & Capo Calculator</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a1714'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='16' fill='%23e8a85c'%3EFD%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Libre+Franklin:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
 <style>
@@ -53,11 +52,8 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
 .header h1{font-family:'DM Serif Display',serif;font-size:2.1rem;color:var(--accent-glow);letter-spacing:0.02em;margin-bottom:4px;}
 .header p{color:var(--text-dim);font-size:0.85rem;font-weight:300;letter-spacing:0.04em;}
 .header .version{font-size:0.68rem;color:var(--text-muted);margin-top:2px;}
-/* Hamburger & nav */
-.header-nav{position:absolute;top:16px;right:0;display:flex;align-items:center;gap:10px;}
-.howto-hint{font-family:'DM Serif Display',serif;font-size:0.78rem;color:var(--accent-dim);cursor:pointer;opacity:0.6;transition:opacity 0.2s;}
-.howto-hint:hover{opacity:1;}
-.hamburger{cursor:pointer;padding:6px;display:flex;flex-direction:column;gap:4px;opacity:0.7;transition:opacity 0.2s;}
+/* Hamburger */
+.hamburger{position:absolute;top:18px;right:0;cursor:pointer;padding:6px;display:flex;flex-direction:column;gap:4px;opacity:0.7;transition:opacity 0.2s;}
 .hamburger:hover{opacity:1;}
 .hamburger span{display:block;width:20px;height:2px;background:var(--accent-glow);border-radius:1px;}
 /* Slide menu */
@@ -252,12 +248,6 @@ select:focus{outline:none;border-color:var(--accent-dim);}
 
 /* Footer */
 .app-footer{margin-top:40px;padding:16px 20px;border-top:1px solid var(--border);font-size:0.75rem;color:var(--text-muted);text-align:center;line-height:1.6;}
-
-/* Song title input */
-.song-title-input{flex:1;background:none;border:none;border-bottom:1px solid transparent;font-family:'DM Serif Display',serif;font-size:1.15rem;color:var(--accent);padding:4px 2px;outline:none;transition:border-color 0.2s;}
-.song-title-input:hover{border-bottom-color:var(--border);}
-.song-title-input:focus{border-bottom-color:var(--accent-dim);}
-.song-title-input::placeholder{color:var(--text-muted);font-style:italic;}
 .app-footer strong{color:var(--text-dim);}
 .app-footer .footer-link{color:var(--accent);text-decoration:none;transition:color 0.2s;}
 .app-footer .footer-link:hover{color:var(--accent-glow);}
@@ -269,7 +259,7 @@ select:focus{outline:none;border-color:var(--accent-dim);}
 .pp-controls label{font-size:0.75rem;color:var(--text-dim);font-weight:500;display:flex;align-items:center;gap:5px;}
 .pp-controls select,.pp-controls input[type="range"]{font-size:0.78rem;padding:4px 6px;background:var(--bg-input);border:1px solid var(--border);border-radius:4px;color:var(--text);}
 .pp-info{font-size:0.72rem;color:var(--accent);font-weight:600;margin-left:auto;white-space:nowrap;}
-.pp-page{background:white;color:black;width:816px;padding:36px 40px;font-family:'JetBrains Mono',monospace;margin-bottom:16px;border-radius:4px;box-shadow:0 4px 24px rgba(0,0,0,0.4);position:relative;overflow:hidden;box-sizing:border-box;}
+.pp-page{background:white;color:black;width:816px;min-height:1056px;padding:48px 52px;font-family:'JetBrains Mono',monospace;margin-bottom:16px;border-radius:4px;box-shadow:0 4px 24px rgba(0,0,0,0.4);position:relative;overflow:hidden;}
 .pp-page-num{position:absolute;bottom:20px;right:28px;font-size:8pt;color:#999;font-family:'Libre Franklin',sans-serif;}
 .pp-header{margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid #ddd;}
 .pp-title{font-family:'DM Serif Display',serif;font-size:14pt;color:#222;margin-bottom:2px;}
@@ -284,17 +274,15 @@ select:focus{outline:none;border-color:var(--accent-dim);}
 .pp-break{width:100%;border:none;border-top:1px dashed #ccc;margin:8px 0;}
 
 /* Print */
-@page{margin:0;size:letter;}
 @media print{
-  body{background:white;color:black;margin:0;padding:0;}
+  body{background:white;color:black;}
   body::before,.app,.toast{display:none!important;}
   .pp-overlay{display:block!important;position:static;background:none;padding:0;overflow:visible;}
-  .pp-controls,.pp-print-tip{display:none!important;}
-  .pp-page{box-shadow:none;margin:0;border-radius:0;page-break-after:always;page-break-inside:avoid;width:100%;overflow:hidden;}
+  .pp-controls{display:none!important;}
+  .pp-page{box-shadow:none;margin:0;padding:48px 52px;border-radius:0;page-break-after:always;width:100%;min-height:auto;}
   .pp-page:last-child{page-break-after:avoid;}
 }
 .print-title{display:none;}
-#saveDropdown button:hover{background:rgba(232,168,92,0.12);}
 </style>
 </head>
 <body>
@@ -302,12 +290,9 @@ select:focus{outline:none;border-color:var(--accent-dim);}
   <div class="header">
     <h1>Fretboard Distillery</h1>
     <p>Transpose any song · Keep the shapes you love · Let the capo do the math</p>
-    <div class="version">v2.2.2</div>
-    <div class="header-nav">
-      <span class="howto-hint" id="howtoHint">How to »</span>
-      <div class="hamburger" id="hamburgerBtn">
-        <span></span><span></span><span></span>
-      </div>
+    <div class="version">v2.2</div>
+    <div class="hamburger" id="hamburgerBtn">
+      <span></span><span></span><span></span>
     </div>
   </div>
 
@@ -320,8 +305,8 @@ select:focus{outline:none;border-color:var(--accent-dim);}
       </div>
       <div class="menu-item" id="menuHowTo">🎸 How To Use</div>
       <div class="menu-item" id="menuGuide">📖 Features</div>
-      <div class="menu-item" id="menuLearn">🎓 Learn Guitar Basics</div>
       <div class="menu-item" id="menuNNS">♯ Nashville Number Table</div>
+      <div class="menu-item" id="menuPerform">▶ Performance Mode</div>
     </div>
   </div>
 
@@ -333,611 +318,49 @@ select:focus{outline:none;border-color:var(--accent-dim);}
         <button class="btn btn-secondary btn-sm" id="guideClose">✕ Close</button>
       </div>
       <div class="guide-body">
-        <div class="guide-item"><div class="guide-label">Paste or Open a Song</div><div class="guide-desc">Paste chord/lyric text, open a file (.txt, .docx, .cho, .chordpro, .fba), or try the demo. Chords go on the line above lyrics.</div></div>
-        <div class="guide-item"><div class="guide-label">Transpose with Shapes + Capo</div><div class="guide-desc">Pick the <strong>Key</strong> the audience hears, then the <strong>Shape Key</strong> your fingers play. Capo auto-calculates. Or nudge capo manually.</div></div>
+        <div class="guide-item"><div class="guide-label">Paste or Open a Song</div><div class="guide-desc">Paste chord/lyric text, open a file (.txt, .docx, .cho, .fba), or try the demo. Chords go on the line above lyrics.</div></div>
+        <div class="guide-item"><div class="guide-label">Transpose with Shapes + Capo</div><div class="guide-desc">Pick the <strong>Sounding Key</strong> the audience hears, then the <strong>Shape Key</strong> your fingers play. Capo auto-calculates. Or nudge capo manually.</div></div>
         <div class="guide-item"><div class="guide-label">♯ Nashville Numbers</div><div class="guide-desc">Toggle to replace chords with scale-degree numbers (1, 4, 5⁻, etc.). Numbers stay the same in every key. Full NNS reference table in the ☰ menu.</div></div>
         <div class="guide-item"><div class="guide-label">✎ Edit Chord Positions</div><div class="guide-desc">Click the button, click any chord, then <strong>arrow keys</strong> or <strong>Space/Backspace</strong> to slide it over the correct syllable.</div></div>
         <div class="guide-item"><div class="guide-label">Chord Diagrams &amp; Simplified Voicings</div><div class="guide-desc">Each chord shows a fretboard diagram. Common chords include a simpler alternative that's easier to play.</div></div>
         <div class="guide-item"><div class="guide-label">☰ Sparse Chart</div><div class="guide-desc">A compact roadmap showing just section names and chord progressions — no lyrics. Available in Performance Mode and Print Preview. Use <strong>📋 Copy</strong> to paste it into any document.</div></div>
-        <div class="guide-item"><div class="guide-label">💾 Save &amp; Reopen</div><div class="guide-desc">Save as <strong>.txt</strong> (editable document with chords and lyrics) or <strong>.fba</strong> (project file with all settings). Reopen .fba files from the Open File tab.</div></div>
+        <div class="guide-item"><div class="guide-label">💾 Save &amp; Reopen</div><div class="guide-desc">Save as <strong>.fba</strong> — stores song, settings, and position edits. Name your file and reopen from the Open File tab.</div></div>
         <div class="guide-item"><div class="guide-label">🖨 Smart Print Preview</div><div class="guide-desc">Auto-fits to fewest pages. Choose 1 or 2 columns, font size (9–12pt), spacing. Options for chord diagrams and sparse chart mode.</div></div>
         <div class="guide-item"><div class="guide-label">▶ Performance Mode</div><div class="guide-desc">Fullscreen chord sheet with auto-scroll (15-sec countdown to get ready), adjustable speed, optional metronome with BPM control, sparse chart toggle, and copy to clipboard.</div></div>
       </div>
     </div>
   </div>
 
-  <!-- How To Modal (expanded) -->
+  <!-- How To Modal -->
   <div class="guide-overlay" id="howToOverlay">
-    <div class="guide-panel" style="max-width:580px;">
+    <div class="guide-panel" style="max-width:520px;">
       <div class="guide-header">
-        <span style="font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--accent);">How To Use Fretboard Distillery</span>
+        <span style="font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--accent);">How To Use</span>
         <button class="btn btn-secondary btn-sm" id="howToClose">✕ Close</button>
       </div>
       <div class="guide-body">
         <div class="guide-item" style="border-left-color:var(--key-color);">
-          <div class="guide-label" style="color:var(--key-color);">1. Load Your Song</div>
+          <div class="guide-label" style="color:var(--key-color);">Getting Started</div>
           <div class="guide-desc">
-            Paste a chord sheet directly into the input area — chords go on the line above the lyrics they belong to. Section labels like <strong>[Verse]</strong> and <strong>[Chorus]</strong> help organize the chart.<br><br>
-            <strong>From a website?</strong> On the chord site, select the chords and lyrics, copy them (Ctrl+C / Cmd+C), and paste into Fretboard Distillery. We automatically clean up formatting from sites like Ultimate Guitar.<br><br>
-            You can also open files: <strong>.txt</strong>, <strong>.docx</strong> (Word), <strong>.cho</strong> / <strong>.chordpro</strong> (ChordPro), or <strong>.fba</strong> (previously saved from this tool).
+            <strong>1.</strong> Paste your chord sheet into the input area, or open a file (.txt, .docx, .cho).<br>
+            <strong>2.</strong> Click <strong>Parse & Load Song</strong>.<br>
+            <strong>3.</strong> Pick your favorite chord shapes under <strong>Play Shapes In</strong>.<br>
+            <strong>4.</strong> Adjust the <strong>Sounding Key</strong> to match the song — the capo calculates for you.<br>
+            <strong>5.</strong> Fine-tune chord positions with <strong>✎ Edit Positions</strong> if needed.<br>
+            <strong>6.</strong> Save your work with <strong>💾 Save .fba</strong> or print with <strong>🖨 Print</strong>.
           </div>
         </div>
         <div class="guide-item" style="border-left-color:var(--shape-color);">
-          <div class="guide-label" style="color:var(--shape-color);">2. Choose Your Shapes &amp; Key</div>
+          <div class="guide-label" style="color:var(--shape-color);">Performance Mode</div>
           <div class="guide-desc">
-            <strong>Key</strong> is what the audience hears — set this to match the original song or your singer's range.<br><br>
-            <strong>Play Shapes In</strong> is the chord family your fingers actually play. If you're comfortable with G, C, D, Em shapes, pick G. The tool calculates the capo position automatically.<br><br>
-            <strong>Why this matters:</strong> A song in the key of Bb is tough to play without barre chords. But if you set Shapes to G and Key to Bb, the tool tells you: capo on fret 3, play your familiar G shapes. Same sound, easier hands.
+            <strong>1.</strong> Load and set up your song first.<br>
+            <strong>2.</strong> Click the <strong>▶</strong> button (or find it in the ☰ menu).<br>
+            <strong>3.</strong> Adjust scroll speed with the <strong>+/−</strong> buttons before you start.<br>
+            <strong>4.</strong> Hit <strong>▶ Play</strong> — a 15-second countdown gives you time to grab your guitar.<br>
+            <strong>5.</strong> Turn on the <strong>Metronome</strong> toggle and set your BPM if you want a click track.<br>
+            <strong>6.</strong> Hit <strong>⏸ Pause</strong> anytime, or <strong>✕ Exit</strong> to return.
           </div>
         </div>
-        <div class="guide-item" style="border-left-color:var(--capo-color);">
-          <div class="guide-label" style="color:var(--capo-color);">3. Fine-Tune</div>
-          <div class="guide-desc">
-            <strong>✎ Edit Positions:</strong> Click any chord and use arrow keys or Space/Backspace to slide it left or right, lining it up precisely over the syllable where the chord change happens.<br><br>
-            <strong>♯ Nashville:</strong> Toggles chord names to scale-degree numbers. Useful when your band leader calls out numbers instead of chord names.<br><br>
-            <strong>☰ Sparse:</strong> Shows a compact roadmap — just section names and chord progressions, no lyrics. Great when you know the words and just need the changes.
-          </div>
-        </div>
-        <div class="guide-item" style="border-left-color:var(--accent);">
-          <div class="guide-label" style="color:var(--accent);">4. Perform, Print, or Save</div>
-          <div class="guide-desc">
-            <strong>▶ Performance Mode:</strong> Fullscreen chord sheet with auto-scroll. Hit Play and a 15-second countdown gives you time to grab your guitar. Adjust speed with +/−. Turn on the metronome for a click track — it starts immediately when you hit Play so you can count in.<br><br>
-            <strong>🖨 Print:</strong> Opens a smart preview that auto-fits your song to the fewest pages. Choose 1 or 2 columns, font size, and whether to include chord diagrams or a sparse chart.<br><br>
-            <strong>💾 Save:</strong> Click Save to choose your format — <strong>.txt</strong> exports an editable document with your transposed chords and lyrics, while <strong>.fba</strong> saves the full project (key, capo, position edits, everything) so you can reopen it later from the Open File tab.
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Learn Guitar Basics Modal -->
-  <div class="guide-overlay" id="learnOverlay">
-    <div class="guide-panel" style="max-width:640px;">
-      <div class="guide-header">
-        <span style="font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--accent);">Learn Guitar Basics</span>
-        <button class="btn btn-secondary btn-sm" id="learnClose">✕ Close</button>
-      </div>
-      <div class="guide-body">
-
-        <!-- 1-4-5-6 PATTERN — MOVED TO TOP -->
-        <div class="guide-item" style="border-left-color:var(--nash-color);">
-          <div class="guide-label" style="color:var(--nash-color);">The 1-4-5-6 Pattern — The DNA of Most Songs</div>
-          <div class="guide-desc">
-            Most popular songs use the same <em>relationships</em> between chords, just in different keys. These relationships are numbered 1 through 7 (the Nashville Number System):<br><br>
-            <strong>1</strong> = home base (the key chord)<br>
-            <strong>4</strong> = the lift (feels like rising)<br>
-            <strong>5</strong> = the tension (wants to resolve back to 1)<br>
-            <strong>6</strong> = the emotional one (minor, pulls at heartstrings)<br><br>
-            In the key of G: <strong>1=G, 4=C, 5=D, 6=Em</strong> <span style="color:var(--shape-color);">← New guitarists normally learn these chords first!</span><br>
-            In the key of C: <strong>1=C, 4=F, 5=G, 6=Am</strong><br>
-            In the key of D: <strong>1=D, 4=G, 5=A, 6=Bm</strong><br><br>
-            Same pattern, different starting point. Once you hear 1-4-5-6 in one key, you'll recognize it everywhere.<br><br>
-            <em style="color:var(--accent);">Try it:</em> Toggle Nashville Numbers on a loaded song. Watch how the same numbers appear regardless of which key you transpose to.
-          </div>
-        </div>
-
-        <!-- FINGER NAMING -->
-        <div class="guide-item" style="border-left-color:var(--accent);">
-          <div class="guide-label" style="color:var(--accent);">Know Your Fingers — The Numbering System</div>
-          <div class="guide-desc">
-            Before you start learning chords, you need to know how guitarists number their fretting hand fingers. This is universal — every chord chart, lesson, and diagram uses it:<br><br>
-            <span style="display:inline-block;margin:6px 0;">
-              <img src="data:image/png;base64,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" width="170" alt="Fretting hand finger numbering: T=Thumb, 1=Index, 2=Middle, 3=Ring, 4=Pinky" style="vertical-align:middle;border-radius:8px;"/>
-            </span><br>
-            <span style="color:var(--text-muted);font-size:0.72rem;">
-              <span style="color:#5ba3d9;">●1</span> Index &nbsp;
-              <span style="color:#e8a85c;">●2</span> Middle &nbsp;
-              <span style="color:#6db56d;">●3</span> Ring &nbsp;
-              <span style="color:#c27adb;">●4</span> Pinky &nbsp;
-              <span style="color:#a89e90;">T</span> Thumb (rarely used for fretting)
-            </span><br><br>
-            These are the same colors you'll see in all the chord diagrams throughout Fretboard Distillery. When a diagram shows a <span style="color:#6db56d;">green dot labeled 3</span>, that means your ring finger goes there. Once you internalize this numbering, reading chord diagrams becomes instant.
-          </div>
-        </div>
-
-        <!-- LEARN YOUR FIRST FOUR CHORDS -->
-        <div class="guide-item" style="border-left-color:var(--shape-color);padding:14px 12px;">
-          <div class="guide-label" style="color:var(--shape-color);font-size:0.88rem;">🎸 Learn Your First Four Chords</div>
-          <div class="guide-desc">
-            These four chords — <strong>G, Cadd9, D, and Em</strong> — are the 1, 4, 5, and 6 in the key of G. Learn them and you can play hundreds of songs. The secret? A clever finger pattern that minimizes hand movement between chords.<br><br>
-
-            <strong style="color:var(--accent);font-size:0.82rem;">Step 1: G Major (4 fingers)</strong><br>
-            <span style="display:inline-block;margin:6px 0;">
-              <svg width="180" height="110" viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
-                <rect x="20" y="20" width="140" height="3" rx="1.5" fill="#a89e90"/>
-                <line x1="20" y1="20" x2="20" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="48" y1="20" x2="48" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="76" y1="20" x2="76" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="104" y1="20" x2="104" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="132" y1="20" x2="132" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="160" y1="20" x2="160" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="20" y1="40" x2="160" y2="40" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="60" x2="160" y2="60" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="80" x2="160" y2="80" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="100" x2="160" y2="100" stroke="#3d362e" stroke-width="0.8"/>
-                <!-- Open strings D, G -->
-                <circle cx="76" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <circle cx="104" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <!-- Finger 1 (index) on A/fret 2 -->
-                <circle cx="48" cy="50" r="8" fill="#5ba3d9"/><text x="48" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">1</text>
-                <!-- Finger 2 (middle) on low E/fret 3 -->
-                <circle cx="20" cy="70" r="8" fill="#e8a85c"/><text x="20" y="74" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">2</text>
-                <!-- Finger 3 (ring) on B/fret 3 -->
-                <circle cx="132" cy="70" r="8" fill="#6db56d"/><text x="132" y="74" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">3</text>
-                <!-- Finger 4 (pinky) on high E/fret 3 -->
-                <circle cx="160" cy="70" r="8" fill="#c27adb"/><text x="160" y="74" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">4</text>
-              </svg>
-            </span><br>
-            <span style="color:var(--text-muted);font-size:0.7rem;">
-              <span style="color:#5ba3d9;">●1</span> Index: A string, fret 2 &nbsp;
-              <span style="color:#e8a85c;">●2</span> Middle: low E, fret 3 &nbsp;
-              <span style="color:#6db56d;">●3</span> Ring: B string, fret 3 &nbsp;
-              <span style="color:#c27adb;">●4</span> Pinky: high E, fret 3 &nbsp;
-              D and G strings open
-            </span><br><br>
-
-            <strong style="color:var(--accent);font-size:0.82rem;">Step 2: Cadd9 — Move only two fingers!</strong><br>
-            <span style="display:inline-block;margin:6px 0;">
-              <svg width="180" height="110" viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
-                <rect x="20" y="20" width="140" height="3" rx="1.5" fill="#a89e90"/>
-                <line x1="20" y1="20" x2="20" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="48" y1="20" x2="48" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="76" y1="20" x2="76" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="104" y1="20" x2="104" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="132" y1="20" x2="132" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="160" y1="20" x2="160" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="20" y1="40" x2="160" y2="40" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="60" x2="160" y2="60" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="80" x2="160" y2="80" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="100" x2="160" y2="100" stroke="#3d362e" stroke-width="0.8"/>
-                <!-- Mute low E -->
-                <text x="20" y="13" text-anchor="middle" font-size="10" fill="#6b6158" font-family="monospace">✕</text>
-                <!-- Open G string -->
-                <circle cx="104" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <!-- Finger 1 (index) on D/fret 2 — MOVED DOWN from A -->
-                <circle cx="76" cy="50" r="8" fill="#5ba3d9"/><text x="76" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">1</text>
-                <!-- Finger 2 (middle) on A/fret 3 — MOVED DOWN from low E -->
-                <circle cx="48" cy="70" r="8" fill="#e8a85c"/><text x="48" y="74" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">2</text>
-                <!-- Finger 3 (ring) on B/fret 3 — STAYS PUT -->
-                <circle cx="132" cy="70" r="8" fill="#6db56d"/><text x="132" y="74" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">3</text>
-                <!-- Finger 4 (pinky) on high E/fret 3 — STAYS PUT -->
-                <circle cx="160" cy="70" r="8" fill="#c27adb"/><text x="160" y="74" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">4</text>
-              </svg>
-            </span><br>
-            <span style="color:var(--text-muted);font-size:0.7rem;">
-              <span style="color:#5ba3d9;">●1</span> Index: D string, fret 2 &nbsp;
-              <span style="color:#e8a85c;">●2</span> Middle: A string, fret 3 &nbsp;
-              <span style="color:#6db56d;">●3</span> Ring: B/fret 3 <strong>(stays!)</strong> &nbsp;
-              <span style="color:#c27adb;">●4</span> Pinky: high E/fret 3 <strong>(stays!)</strong> &nbsp;
-              Skip low E
-            </span><br><br>
-            <div style="background:rgba(109,181,109,0.08);border:1px solid rgba(109,181,109,0.2);border-radius:6px;padding:8px 10px;margin:4px 0;font-size:0.74rem;">
-              <strong style="color:var(--shape-color);">🎯 The Pivot:</strong> Ring finger (3) and Pinky (4) <strong>don't move at all</strong> between G and Cadd9. Only your Index and Middle fingers each drop down one string. That's it!<br><br>
-              <strong>Practice:</strong> G → Cadd9 → G → Cadd9, back and forth. Focus on keeping fingers 3 and 4 planted. This is your very first chord change — and it's one of the easiest you'll ever learn.
-            </div><br>
-
-            <strong style="color:var(--accent);font-size:0.82rem;">Step 3: Add D — Your ring finger is the anchor</strong><br>
-            <span style="display:inline-block;margin:6px 0;">
-              <svg width="180" height="110" viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
-                <rect x="20" y="20" width="140" height="3" rx="1.5" fill="#a89e90"/>
-                <line x1="20" y1="20" x2="20" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="48" y1="20" x2="48" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="76" y1="20" x2="76" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="104" y1="20" x2="104" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="132" y1="20" x2="132" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="160" y1="20" x2="160" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="20" y1="40" x2="160" y2="40" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="60" x2="160" y2="60" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="80" x2="160" y2="80" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="100" x2="160" y2="100" stroke="#3d362e" stroke-width="0.8"/>
-                <!-- Mute low E and A -->
-                <text x="20" y="13" text-anchor="middle" font-size="10" fill="#6b6158" font-family="monospace">✕</text>
-                <text x="48" y="13" text-anchor="middle" font-size="10" fill="#6b6158" font-family="monospace">✕</text>
-                <!-- Open D string -->
-                <circle cx="76" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <!-- Finger 1 (index) on G/fret 2 -->
-                <circle cx="104" cy="50" r="8" fill="#5ba3d9"/><text x="104" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">1</text>
-                <!-- Finger 3 (ring) on B/fret 3 — STILL THE ANCHOR -->
-                <circle cx="132" cy="70" r="8" fill="#6db56d"/><text x="132" y="74" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">3</text>
-                <!-- Finger 2 (middle) on high E/fret 2 -->
-                <circle cx="160" cy="50" r="8" fill="#e8a85c"/><text x="160" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">2</text>
-              </svg>
-            </span><br>
-            <span style="color:var(--text-muted);font-size:0.7rem;">
-              <span style="color:#5ba3d9;">●1</span> Index: G string, fret 2 &nbsp;
-              <span style="color:#e8a85c;">●2</span> Middle: high E, fret 2 &nbsp;
-              <span style="color:#6db56d;">●3</span> Ring: B/fret 3 <strong>(still the anchor!)</strong> &nbsp;
-              Open D string
-            </span><br><br>
-            <div style="background:rgba(109,181,109,0.08);border:1px solid rgba(109,181,109,0.2);border-radius:6px;padding:8px 10px;margin:4px 0;font-size:0.74rem;">
-              <strong style="color:var(--shape-color);">🎯 The Pivot:</strong> Your ring finger (3) stays on B string, fret 3 for <strong>all three chords</strong> — G, Cadd9, and D. It's your anchor point.<br><br>
-              <strong>Practice patterns:</strong><br>
-              • G → Cadd9 → D → Cadd9 → G (repeat)<br>
-              • G → D → Cadd9 → D → G → D → Cadd9 → D (repeat)<br>
-              Take it slow. Speed comes with muscle memory.
-            </div><br>
-
-            <strong style="color:var(--accent);font-size:0.82rem;">Step 4: Add Em — Your first full progression!</strong><br>
-            <span style="display:inline-block;margin:6px 0;">
-              <svg width="180" height="110" viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
-                <rect x="20" y="20" width="140" height="3" rx="1.5" fill="#a89e90"/>
-                <line x1="20" y1="20" x2="20" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="48" y1="20" x2="48" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="76" y1="20" x2="76" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="104" y1="20" x2="104" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="132" y1="20" x2="132" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="160" y1="20" x2="160" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="20" y1="40" x2="160" y2="40" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="60" x2="160" y2="60" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="80" x2="160" y2="80" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="100" x2="160" y2="100" stroke="#3d362e" stroke-width="0.8"/>
-                <!-- All open except A and D -->
-                <circle cx="20" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <circle cx="104" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <circle cx="132" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <circle cx="160" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <!-- Finger 2 (middle) on A/fret 2 -->
-                <circle cx="48" cy="50" r="8" fill="#e8a85c"/><text x="48" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">2</text>
-                <!-- Finger 3 (ring) on D/fret 2 -->
-                <circle cx="76" cy="50" r="8" fill="#6db56d"/><text x="76" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">3</text>
-              </svg>
-            </span><br>
-            <span style="color:var(--text-muted);font-size:0.7rem;">
-              <span style="color:#e8a85c;">●2</span> Middle: A string, fret 2 &nbsp;
-              <span style="color:#6db56d;">●3</span> Ring: D string, fret 2 &nbsp;
-              All other strings open — just two fingers!
-            </span><br><br>
-            <div style="background:rgba(232,168,92,0.08);border:1px solid rgba(232,168,92,0.2);border-radius:6px;padding:8px 10px;margin:4px 0;font-size:0.74rem;">
-              <strong style="color:var(--accent);">🎉 You now have a full 1-4-5-6 progression in the key of G!</strong><br>
-              G(1) → Cadd9(4) → D(5) → Em(6) — this chord pattern is in hundreds of popular songs.<br><br>
-              <strong>Practice mixing all four:</strong><br>
-              • G → Cadd9 → D → Em (repeat)<br>
-              • G → Em → Cadd9 → D (repeat)<br>
-              • Em → Cadd9 → G → D (repeat)<br><br>
-              Search online for <strong>"simple songs in the key of G"</strong> to find songs you can play with just these four chords. You'll be surprised how many there are!<br><br>
-              <strong style="color:var(--accent);">💡 Pro tip:</strong> Paste any song into Fretboard Distillery, set <strong>Play Shapes In</strong> to G, and the tool converts it to these four chords with a capo. You're not limited to songs originally in G — you can play songs in <em>any</em> key using the shapes you just learned.
-            </div>
-          </div>
-        </div>
-
-        <!-- EXPAND TO KEY OF C -->
-        <div class="guide-item" style="border-left-color:var(--key-color);">
-          <div class="guide-label" style="color:var(--key-color);font-size:0.88rem;">🎸 Next Step: The Key of C — Your Second Chord Family</div>
-          <div class="guide-desc">
-            Once you're comfortable with G, Cadd9, D, and Em, it's time to add the key of C. The 1-4-5-6 in C is: <strong>C, F, G, Am</strong>. You already know G! That means you only need three new shapes — and the pivot technique you learned makes them easy.<br><br>
-
-            <strong style="color:var(--accent);font-size:0.82rem;">Step 1: Am and C — Your first pair</strong><br><br>
-
-            <strong>Am (x02210)</strong> — just two fingers plus your ring finger:<br>
-            <span style="display:inline-block;margin:6px 0;">
-              <svg width="180" height="110" viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
-                <rect x="20" y="20" width="140" height="3" rx="1.5" fill="#a89e90"/>
-                <line x1="20" y1="20" x2="20" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="48" y1="20" x2="48" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="76" y1="20" x2="76" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="104" y1="20" x2="104" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="132" y1="20" x2="132" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="160" y1="20" x2="160" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="20" y1="40" x2="160" y2="40" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="60" x2="160" y2="60" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="80" x2="160" y2="80" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="100" x2="160" y2="100" stroke="#3d362e" stroke-width="0.8"/>
-                <!-- Mute low E -->
-                <text x="20" y="13" text-anchor="middle" font-size="10" fill="#6b6158" font-family="monospace">✕</text>
-                <!-- Open A, D, high E -->
-                <circle cx="48" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <circle cx="160" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <!-- Finger 1 (index) on B/fret 1 -->
-                <circle cx="132" cy="30" r="8" fill="#5ba3d9"/><text x="132" y="34" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">1</text>
-                <!-- Finger 2 (middle) on D/fret 2 -->
-                <circle cx="76" cy="50" r="8" fill="#e8a85c"/><text x="76" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">2</text>
-                <!-- Finger 3 (ring) on G/fret 2 -->
-                <circle cx="104" cy="50" r="8" fill="#6db56d"/><text x="104" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">3</text>
-              </svg>
-            </span><br>
-            <span style="color:var(--text-muted);font-size:0.7rem;">
-              <span style="color:#5ba3d9;">●1</span> Index: B string, fret 1 &nbsp;
-              <span style="color:#e8a85c;">●2</span> Middle: D string, fret 2 &nbsp;
-              <span style="color:#6db56d;">●3</span> Ring: G string, fret 2 &nbsp;
-              Skip low E, high E open
-            </span><br><br>
-
-            <strong>C major (x32010)</strong> — looks a lot like Am!<br>
-            <span style="display:inline-block;margin:6px 0;">
-              <svg width="180" height="110" viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
-                <rect x="20" y="20" width="140" height="3" rx="1.5" fill="#a89e90"/>
-                <line x1="20" y1="20" x2="20" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="48" y1="20" x2="48" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="76" y1="20" x2="76" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="104" y1="20" x2="104" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="132" y1="20" x2="132" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="160" y1="20" x2="160" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="20" y1="40" x2="160" y2="40" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="60" x2="160" y2="60" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="80" x2="160" y2="80" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="100" x2="160" y2="100" stroke="#3d362e" stroke-width="0.8"/>
-                <!-- Mute low E -->
-                <text x="20" y="13" text-anchor="middle" font-size="10" fill="#6b6158" font-family="monospace">✕</text>
-                <!-- Open D, G, high E -->
-                <circle cx="76" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <circle cx="104" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <circle cx="160" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <!-- Finger 1 (index) on B/fret 1 -->
-                <circle cx="132" cy="30" r="8" fill="#5ba3d9"/><text x="132" y="34" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">1</text>
-                <!-- Finger 2 (middle) on D/fret 2 -->
-                <circle cx="76" cy="50" r="8" fill="#e8a85c"/><text x="76" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">2</text>
-                <!-- Finger 3 (ring) on A/fret 3 -->
-                <circle cx="48" cy="70" r="8" fill="#6db56d"/><text x="48" y="74" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">3</text>
-              </svg>
-            </span><br>
-            <span style="color:var(--text-muted);font-size:0.7rem;">
-              <span style="color:#5ba3d9;">●1</span> Index: B string, fret 1 <strong>(stays!)</strong> &nbsp;
-              <span style="color:#e8a85c;">●2</span> Middle: D string, fret 2 <strong>(stays!)</strong> &nbsp;
-              <span style="color:#6db56d;">●3</span> Ring: A string, fret 3 &nbsp;
-              Skip low E
-            </span><br><br>
-            <div style="background:rgba(109,181,109,0.08);border:1px solid rgba(109,181,109,0.2);border-radius:6px;padding:8px 10px;margin:4px 0;font-size:0.74rem;">
-              <strong style="color:var(--shape-color);">🎯 The Pivot:</strong> Index (1) and Middle (2) <strong>stay on the same strings and frets</strong> for both Am and C! Only your Ring finger (3) moves — from G string, fret 2 to A string, fret 3. One finger, one string.<br><br>
-              <strong>Practice:</strong> Am → C → Am → C, back and forth. Focus on keeping fingers 1 and 2 planted. You'll be switching smoothly in no time.
-            </div><br>
-
-            <strong style="color:var(--accent);font-size:0.82rem;">Step 2: Add Fmaj7 — The beginner-friendly F</strong><br>
-            F major is traditionally a barre chord — the #1 reason beginners quit. But <strong>Fmaj7</strong> (xx3210) sounds beautiful and uses the same pivot concept:<br><br>
-            <span style="display:inline-block;margin:6px 0;">
-              <svg width="180" height="110" viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
-                <rect x="20" y="20" width="140" height="3" rx="1.5" fill="#a89e90"/>
-                <line x1="20" y1="20" x2="20" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="48" y1="20" x2="48" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="76" y1="20" x2="76" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="104" y1="20" x2="104" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="132" y1="20" x2="132" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="160" y1="20" x2="160" y2="100" stroke="#4a423a" stroke-width="1"/>
-                <line x1="20" y1="40" x2="160" y2="40" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="60" x2="160" y2="60" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="80" x2="160" y2="80" stroke="#3d362e" stroke-width="0.8"/>
-                <line x1="20" y1="100" x2="160" y2="100" stroke="#3d362e" stroke-width="0.8"/>
-                <!-- Mute low E and A -->
-                <text x="20" y="13" text-anchor="middle" font-size="10" fill="#6b6158" font-family="monospace">✕</text>
-                <text x="48" y="13" text-anchor="middle" font-size="10" fill="#6b6158" font-family="monospace">✕</text>
-                <!-- Open high E -->
-                <circle cx="160" cy="13" r="4" fill="none" stroke="#a89e90" stroke-width="1"/>
-                <!-- Finger 1 (index) on B/fret 1 -->
-                <circle cx="132" cy="30" r="8" fill="#5ba3d9"/><text x="132" y="34" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">1</text>
-                <!-- Finger 2 (middle) on G/fret 2 -->
-                <circle cx="104" cy="50" r="8" fill="#e8a85c"/><text x="104" y="54" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">2</text>
-                <!-- Finger 3 (ring) on D/fret 3 -->
-                <circle cx="76" cy="70" r="8" fill="#6db56d"/><text x="76" y="74" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">3</text>
-              </svg>
-            </span><br>
-            <span style="color:var(--text-muted);font-size:0.7rem;">
-              <span style="color:#5ba3d9;">●1</span> Index: B string, fret 1 <strong>(stays!)</strong> &nbsp;
-              <span style="color:#e8a85c;">●2</span> Middle: G string, fret 2 &nbsp;
-              <span style="color:#6db56d;">●3</span> Ring: D string, fret 3 &nbsp;
-              High E open
-            </span><br><br>
-            <div style="background:rgba(109,181,109,0.08);border:1px solid rgba(109,181,109,0.2);border-radius:6px;padding:8px 10px;margin:4px 0;font-size:0.74rem;">
-              <strong style="color:var(--shape-color);">🎯 The Pivot from C:</strong> Index (1) stays planted on B/fret 1. Middle (2) drops from D string to G string. Ring (3) drops from A string to D string. It's the same <strong>shift-down-one-string</strong> pattern you learned going from G to Cadd9!<br><br>
-              <strong>Practice:</strong><br>
-              • C → Fmaj7 → C → Fmaj7 (back and forth)<br>
-              • Am → C → Fmaj7 → C (chain all three)
-            </div><br>
-
-            <strong style="color:var(--accent);font-size:0.82rem;">Step 3: Add G — You already know this one!</strong><br>
-            You learned G in the key of G section. Now it's doing double duty as the 5 chord in the key of C. No new shape to learn — just plug it into the progression.<br><br>
-            <div style="background:rgba(232,168,92,0.08);border:1px solid rgba(232,168,92,0.2);border-radius:6px;padding:8px 10px;margin:4px 0;font-size:0.74rem;">
-              <strong style="color:var(--accent);">🎉 You now have a full 1-4-5-6 progression in the key of C!</strong><br>
-              C(1) → Fmaj7(4) → G(5) → Am(6) — another pattern that's in hundreds of songs.<br><br>
-              <strong>Practice mixing all four:</strong><br>
-              • C → Fmaj7 → G → Am (repeat)<br>
-              • Am → Fmaj7 → C → G (repeat)<br>
-              • C → Am → Fmaj7 → G (repeat)<br><br>
-              Search online for <strong>"simple songs in the key of C"</strong> and you'll find a huge list you can play right now.<br><br>
-              <strong style="color:var(--accent);">💡 Keep practicing, you're on your way!</strong> Between the key of G and the key of C, you now have <strong>seven chords</strong> and <strong>two complete chord families</strong>. That's enough to play a massive range of songs — and remember, Fretboard Distillery can convert any song into either family using a capo. Set <strong>Shapes to G</strong> or <strong>Shapes to C</strong>, and the tool does the rest.
-            </div>
-            <br>
-            <div style="background:rgba(91,163,217,0.08);border:1px solid rgba(91,163,217,0.2);border-radius:6px;padding:8px 10px;margin:4px 0;font-size:0.74rem;">
-              <strong style="color:var(--key-color);">Your two chord families:</strong><br>
-              • <strong>Key of G:</strong> G, Cadd9, D, Em<br>
-              • <strong>Key of C:</strong> C, Fmaj7, G, Am
-            </div>
-          </div>
-        </div>
-
-        <!-- 12 NOTES -->
-        <div class="guide-item" style="border-left-color:var(--key-color);">
-          <div class="guide-label" style="color:var(--key-color);">The 12 Notes — That's All There Is</div>
-          <div class="guide-desc">
-            Music uses only 12 notes, then they repeat. In order:<br><br>
-            <strong style="color:var(--chord-color);">A → A#/Bb → B → C → C#/Db → D → D#/Eb → E → F → F#/Gb → G → G#/Ab → (back to A)</strong><br><br>
-            Notice two spots where there's <strong>no sharp/flat between them</strong>: <strong>B→C</strong> and <strong>E→F</strong>. These are only one fret apart on guitar. Every other pair is two frets apart. This is why the Key dropdown looks the way it does — it's the complete set of notes.<br><br>
-            <em style="color:var(--accent);">Try it:</em> Look at the Key dropdown. Count from A to A# — that's 1 fret (1 semitone). Count from B to C — also 1 fret. But A to B is 2 frets.
-          </div>
-        </div>
-
-        <!-- NOTES ON THE FRETBOARD -->
-        <div class="guide-item" style="border-left-color:var(--key-color);">
-          <div class="guide-label" style="color:var(--key-color);">Finding Notes on the Fretboard — Start with String 6</div>
-          <div class="guide-desc">
-            Now that you know the 12 notes, let's see where they live on the guitar. We'll start with <strong>String 6</strong> (the thickest string, low E) — this is the one closest to your face when you hold the guitar.<br><br>
-            The open string is <strong>E</strong>. Each fret moves one note up through the pattern you just learned. Here are the <strong>whole notes</strong> (no sharps or flats):<br><br>
-            <span style="display:inline-block;margin:6px 0;overflow-x:auto;width:100%;">
-              <svg width="520" height="70" viewBox="0 0 520 70" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
-                <!-- Nut -->
-                <rect x="30" y="20" width="4" height="30" rx="1" fill="#a89e90"/>
-                <!-- String line -->
-                <line x1="34" y1="35" x2="510" y2="35" stroke="#6b6158" stroke-width="1.5"/>
-                <!-- Fret lines -->
-                <line x1="72" y1="18" x2="72" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="110" y1="18" x2="110" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="148" y1="18" x2="148" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="186" y1="18" x2="186" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="224" y1="18" x2="224" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="262" y1="18" x2="262" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="300" y1="18" x2="300" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="338" y1="18" x2="338" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="376" y1="18" x2="376" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="414" y1="18" x2="414" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="452" y1="18" x2="452" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="490" y1="18" x2="490" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <!-- Fret numbers -->
-                <text x="15" y="39" font-size="8" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">0</text>
-                <text x="53" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">1</text>
-                <text x="91" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">2</text>
-                <text x="129" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">3</text>
-                <text x="167" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">4</text>
-                <text x="205" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">5</text>
-                <text x="243" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">6</text>
-                <text x="281" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">7</text>
-                <text x="319" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">8</text>
-                <text x="357" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">9</text>
-                <text x="395" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">10</text>
-                <text x="433" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">11</text>
-                <text x="471" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">12</text>
-                <!-- Open E -->
-                <circle cx="15" cy="35" r="10" fill="#5ba3d9"/><text x="15" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">E</text>
-                <!-- F at fret 1 — highlight B→C / E→F rule -->
-                <circle cx="53" cy="35" r="10" fill="#e07c5a"/><text x="53" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">F</text>
-                <!-- G at fret 3 -->
-                <circle cx="129" cy="35" r="10" fill="#5ba3d9"/><text x="129" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">G</text>
-                <!-- A at fret 5 -->
-                <circle cx="205" cy="35" r="10" fill="#5ba3d9"/><text x="205" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">A</text>
-                <!-- B at fret 7 -->
-                <circle cx="281" cy="35" r="10" fill="#5ba3d9"/><text x="281" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">B</text>
-                <!-- C at fret 8 — highlight B→C rule -->
-                <circle cx="319" cy="35" r="10" fill="#e07c5a"/><text x="319" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">C</text>
-                <!-- D at fret 10 -->
-                <circle cx="395" cy="35" r="10" fill="#5ba3d9"/><text x="395" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">D</text>
-                <!-- E at fret 12 (octave) -->
-                <circle cx="471" cy="35" r="10" fill="#6db56d"/><text x="471" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">E</text>
-              </svg>
-            </span><br>
-            <span style="color:var(--text-muted);font-size:0.7rem;">
-              <span style="color:#5ba3d9;">● whole notes</span> &nbsp;
-              <span style="color:#e07c5a;">● E→F and B→C (no fret between them!)</span> &nbsp;
-              <span style="color:#6db56d;">● octave — same note, 12 frets higher</span>
-            </span><br><br>
-
-            Notice how the <strong>E→F</strong> and <strong>B→C</strong> gaps from the 12 Notes section show up here — they're only 1 fret apart (shown in <span style="color:#e07c5a;">orange</span>), while every other whole note is 2 frets apart. That's the pattern in action on a real string.<br><br>
-
-            At fret 12, you're back to <strong>E</strong> — one octave higher. The whole pattern repeats from there.<br><br>
-
-            <strong style="color:var(--accent);font-size:0.82rem;">The same pattern continues on String 5 (A)</strong><br>
-            String 5 is tuned to <strong>A</strong>, so the same sequence of whole notes starts from A:<br><br>
-            <span style="display:inline-block;margin:6px 0;overflow-x:auto;width:100%;">
-              <svg width="520" height="70" viewBox="0 0 520 70" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
-                <!-- Nut -->
-                <rect x="30" y="20" width="4" height="30" rx="1" fill="#a89e90"/>
-                <!-- String line -->
-                <line x1="34" y1="35" x2="510" y2="35" stroke="#6b6158" stroke-width="1.5"/>
-                <!-- Fret lines -->
-                <line x1="72" y1="18" x2="72" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="110" y1="18" x2="110" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="148" y1="18" x2="148" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="186" y1="18" x2="186" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="224" y1="18" x2="224" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="262" y1="18" x2="262" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="300" y1="18" x2="300" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="338" y1="18" x2="338" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="376" y1="18" x2="376" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="414" y1="18" x2="414" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="452" y1="18" x2="452" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <line x1="490" y1="18" x2="490" y2="52" stroke="#4a423a" stroke-width="1"/>
-                <!-- Fret numbers -->
-                <text x="15" y="39" font-size="8" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">0</text>
-                <text x="53" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">1</text>
-                <text x="91" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">2</text>
-                <text x="129" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">3</text>
-                <text x="167" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">4</text>
-                <text x="205" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">5</text>
-                <text x="243" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">6</text>
-                <text x="281" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">7</text>
-                <text x="319" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">8</text>
-                <text x="357" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">9</text>
-                <text x="395" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">10</text>
-                <text x="433" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">11</text>
-                <text x="471" y="64" font-size="7" fill="#6b6158" font-family="'Libre Franklin',sans-serif" text-anchor="middle">12</text>
-                <!-- Open A -->
-                <circle cx="15" cy="35" r="10" fill="#5ba3d9"/><text x="15" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">A</text>
-                <!-- B at fret 2 -->
-                <circle cx="91" cy="35" r="10" fill="#5ba3d9"/><text x="91" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">B</text>
-                <!-- C at fret 3 — highlight B→C rule -->
-                <circle cx="129" cy="35" r="10" fill="#e07c5a"/><text x="129" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">C</text>
-                <!-- D at fret 5 -->
-                <circle cx="205" cy="35" r="10" fill="#5ba3d9"/><text x="205" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">D</text>
-                <!-- E at fret 7 -->
-                <circle cx="281" cy="35" r="10" fill="#5ba3d9"/><text x="281" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">E</text>
-                <!-- F at fret 8 — highlight E→F rule -->
-                <circle cx="319" cy="35" r="10" fill="#e07c5a"/><text x="319" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">F</text>
-                <!-- G at fret 10 -->
-                <circle cx="395" cy="35" r="10" fill="#5ba3d9"/><text x="395" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">G</text>
-                <!-- A at fret 12 (octave) -->
-                <circle cx="471" cy="35" r="10" fill="#6db56d"/><text x="471" y="39" text-anchor="middle" font-size="10" fill="white" font-weight="700" font-family="sans-serif">A</text>
-              </svg>
-            </span><br>
-            <span style="color:var(--text-muted);font-size:0.7rem;">
-              Same rules apply: <span style="color:#e07c5a;">B→C</span> and <span style="color:#e07c5a;">E→F</span> are always 1 fret apart. Everything else is 2.
-            </span><br><br>
-
-            See the pattern? Every string follows the same 12-note sequence — it just starts on a different note. String 6 starts on E, String 5 starts on A, and so on.<br><br>
-
-            <div style="background:rgba(91,163,217,0.08);border:1px solid rgba(91,163,217,0.2);border-radius:6px;padding:8px 10px;margin:4px 0;font-size:0.74rem;">
-              <strong style="color:var(--key-color);">Why this matters:</strong> When you see a chord name like <strong>G</strong> or <strong>C</strong>, that letter is the <em>root note</em> — the foundation of the chord. Now you know where to find those roots on the neck. An <strong>E</strong> chord has its root on String 6, open. A <strong>G</strong> chord? String 6, fret 3. An <strong>A</strong> chord? String 5, open. This is how barre chord shapes work — you slide the same shape to different root notes.
-            </div>
-          </div>
-        </div>
-
-        <!-- CAPO -->
-        <div class="guide-item" style="border-left-color:var(--capo-color);">
-          <div class="guide-label" style="color:var(--capo-color);">What a Capo Actually Does</div>
-          <div class="guide-desc">
-            A capo clamps across all six strings at a fret, raising everything by that many semitones. It's like moving the guitar's nut up the neck.<br><br>
-            <strong>Capo on fret 2</strong> = everything sounds 2 semitones higher. Your G shape now <em>sounds</em> like an A. Your C shape sounds like D. Your D shape sounds like E.<br><br>
-            That's all transposing is — shifting every chord by the same number of semitones. The capo does it mechanically so your fingers don't have to learn new shapes.<br><br>
-            <em style="color:var(--accent);">Try it:</em> Load a song, set Shapes to G, then change the Key and watch the capo number change. Each step in the key = one more fret on the capo.
-          </div>
-        </div>
-
-        <!-- WHY SOME KEYS ARE HARDER -->
-        <div class="guide-item" style="border-left-color:var(--shape-color);">
-          <div class="guide-label" style="color:var(--shape-color);">Why Some Keys Are Harder Than Others</div>
-          <div class="guide-desc">
-            Guitar-friendly keys (G, C, D, A, E) have lots of open chord shapes — your fingers use open strings, which sound full and are easy to play.<br><br>
-            Keys like Bb, Eb, Ab, and F don't have natural open shapes. They traditionally require <strong>barre chords</strong> — pressing your index finger across all six strings. Barre chords are hard for beginners and tiring for everyone.<br><br>
-            <strong>The solution:</strong> use a capo to convert any key into one with open shapes. That's the whole point of the <em>Play Shapes In</em> selector — you pick the easy shapes, and the tool figures out where to put the capo.<br><br>
-            <em style="color:var(--accent);">Try it:</em> Set Key to Bb (a hard key). Now set Shapes to G. The tool says Capo 3 — and all your chords are familiar G-family shapes.
-          </div>
-        </div>
-
-        <!-- BARRE CHORD ALTERNATIVES -->
-        <div class="guide-item" style="border-left-color:var(--chord-color);">
-          <div class="guide-label" style="color:var(--chord-color);">Barre Chord Alternatives — You Don't Need Them</div>
-          <div class="guide-desc">
-            Barre chords are the #1 reason beginners get frustrated. The good news: <strong>there's almost always an easier voicing that sounds just as good</strong>.<br><br>
-            <strong>F → Fmaj7</strong> (xx3210) — Drop the barre completely. Beautiful, dreamy sound. Nobody in the audience will know the difference.<br><br>
-            <strong>Bm → Bm7</strong> (x20202) — Completely open, no barre. Works great for strumming.<br><br>
-            <strong>B → B7</strong> (x21202) — Open voicing with a nice bluesy pull. Perfect as a V chord.<br><br>
-            <strong>Bb → use a capo!</strong> If a song uses Bb, set Shapes to A and Capo 1, or Shapes to G and Capo 3. Problem solved.<br><br>
-            <strong>F#m → F#m7</strong> (202200) — Open voicing, no barre needed.<br><br>
-            <strong>C#m → C#m7</strong> (x42000) — Partial shape, no barre.<br><br>
-            Fretboard Distillery flags barre chords automatically and suggests easier alternatives in the chord diagram section below your song. Look for the green "→ try" suggestions.<br><br>
-            <em style="color:var(--accent);">The big insight:</em> Barre chords exist to move open shapes up the neck. But if you have a capo, the capo does that job for you. Pick easy shapes, let the capo handle the rest.
-          </div>
-        </div>
-
-        <!-- CHORD FAMILIES -->
-        <div class="guide-item" style="border-left-color:var(--text-dim);">
-          <div class="guide-label" style="color:var(--text-dim);">Chord Families — Why Certain Chords Belong Together</div>
-          <div class="guide-desc">
-            Every key has a "family" of 7 chords that naturally sound good together. Three are major (bright), three are minor (moody), and one is diminished (tense, rarely used):<br><br>
-            <strong>Major chords:</strong> 1, 4, 5 (the backbone)<br>
-            <strong>Minor chords:</strong> 2m, 3m, 6m (the color)<br>
-            <strong>Diminished:</strong> 7dim (the spice — used sparingly)<br><br>
-            In the key of G: G(1), Am(2m), Bm(3m), C(4), D(5), Em(6m), F#dim(7dim)<br><br>
-            This is why G, C, D, and Em show up together so often — they're family. The Nashville Number Table in the ☰ menu shows every chord family for all 12 keys.<br><br>
-            <em style="color:var(--accent);">Try it:</em> Open the Nashville Number Table from the menu. Find the key of your song and see which chords "belong." You'll notice most songs stick to 1, 4, 5, and 6.
-          </div>
-        </div>
-
       </div>
     </div>
   </div>
@@ -999,6 +422,7 @@ select:focus{outline:none;border-color:var(--accent-dim);}
     <div class="input-tabs">
       <button class="input-tab active" data-tab="paste">Paste Chords</button>
       <button class="input-tab" data-tab="file">Open File</button>
+      <button class="input-tab" data-tab="url">From URL</button>
     </div>
 
     <div class="tab-content active" id="tab-paste">
@@ -1011,26 +435,37 @@ Em             C       G    D
 That saved a wretch like me"></textarea>
       <div class="format-hint">
         Chords on the line above lyrics. Sections: <code>[Verse]</code> <code>[Chorus]</code>. 
-        Metadata: <code>Key: G</code> <code>Capo: 2</code> <code>Title: Song Name</code><br>
-        <strong style="color:var(--accent-dim);">From a website?</strong> Select the chords &amp; lyrics on the page, copy (Ctrl+C / Cmd+C), and paste here. We'll clean up the formatting automatically.
+        Metadata: <code>Key: G</code> <code>Capo: 2</code> <code>Title: Song Name</code>
       </div>
     </div>
 
     <div class="tab-content" id="tab-file">
       <div class="file-row">
-        <input type="file" id="fileInput" accept=".txt,.cho,.chordpro,.chopro,.pro,.fba,.docx">
+        <input type="file" id="fileInput" accept=".txt,.cho,.chordpro,.fba,.docx">
         <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
           📂 Choose File
         </button>
         <span id="fileName" style="font-size:0.78rem;color:var(--text-dim);">No file selected</span>
       </div>
       <div class="format-hint" style="margin-top:10px;">
-        Supported: <code>.txt</code> <code>.cho</code> <code>.chordpro</code> <code>.chopro</code> (ChordPro) <code>.docx</code> (Word) <code>.fba</code> (Fretboard Distillery native)
+        Supported: <code>.txt</code> <code>.cho</code> (ChordPro) <code>.docx</code> (Word) <code>.fba</code> (Fretboard Distillery native)
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-url">
+      <div class="url-row">
+        <input type="text" class="url-input" id="urlInput" placeholder="Paste a URL...">
+        <button class="btn btn-primary" id="fetchBtn">Fetch</button>
+      </div>
+      <div id="urlError" style="display:none;margin-top:8px;padding:8px 12px;background:rgba(220,80,80,0.12);border:1px solid rgba(220,80,80,0.3);border-radius:6px;font-size:0.75rem;color:#e07070;line-height:1.4;"></div>
+      <div class="format-hint" style="margin-top:10px;">
+        Most tab sites block direct browser fetches (CORS). Copy/paste usually works better.
       </div>
     </div>
 
     <div class="action-row">
       <button class="btn btn-primary" id="parseBtn">Parse &amp; Load Song</button>
+      <button class="btn btn-secondary" id="pasteBtn" title="Paste chord sheet from clipboard">📋 Paste</button>
       <button class="btn btn-secondary" id="loadDemo">Load Demo</button>
     </div>
   </div>
@@ -1040,12 +475,12 @@ That saved a wretch like me"></textarea>
     <div class="section-title"><span class="icon">⚙</span> Transpose Controls</div>
     <div class="controls-grid">
       <div class="control-box">
-        <div class="control-label label-key">◆ Key</div>
+        <div class="control-label label-key">◆ Sounding Key</div>
         <div class="control-value val-key" id="soundingKeyDisplay">G</div>
         <select id="soundingKeySelect">
-          <option>A</option><option>A#/Bb</option><option>B</option><option>C</option><option>C#/Db</option>
-          <option>D</option><option>D#/Eb</option><option>E</option><option>F</option><option>F#/Gb</option>
-          <option selected>G</option><option>G#/Ab</option>
+          <option>C</option><option>C#/Db</option><option>D</option><option>D#/Eb</option>
+          <option>E</option><option>F</option><option>F#/Gb</option><option selected>G</option>
+          <option>G#/Ab</option><option>A</option><option>A#/Bb</option><option>B</option>
         </select>
       </div>
       <div class="control-box">
@@ -1067,7 +502,7 @@ That saved a wretch like me"></textarea>
       </div>
     </div>
     <div class="mode-explain">
-      Change <em>Key</em> or <em>Shape Key</em> → capo auto-calculates.
+      Change <em>Sounding Key</em> or <em>Shape Key</em> → capo auto-calculates.
       Nudge <em>Capo</em> manually → sounding key adjusts.
     </div>
     <div class="action-row no-print">
@@ -1075,13 +510,7 @@ That saved a wretch like me"></textarea>
       <button class="btn btn-toggle" id="nashvilleToggle">♯ Nashville</button>
       <button class="btn btn-toggle" id="sparseToggle">☰ Sparse</button>
       <button class="btn btn-edit" id="editToggle">✎ Edit Positions</button>
-      <div style="position:relative;display:inline-block;" id="saveDropdownWrap">
-        <button class="btn btn-primary" id="saveBtn">💾 Save</button>
-        <div id="saveDropdown" style="display:none;position:absolute;bottom:100%;left:0;margin-bottom:4px;background:var(--bg-card);border:1px solid var(--border);border-radius:8px;padding:4px 0;min-width:200px;box-shadow:0 4px 16px rgba(0,0,0,0.4);z-index:50;">
-          <button class="btn" id="saveTxtBtn" style="display:block;width:100%;text-align:left;border:none;border-radius:0;padding:8px 14px;font-size:0.78rem;color:var(--text);background:none;cursor:pointer;">📄 Save as Document (.txt)</button>
-          <button class="btn" id="saveFbaBtn" style="display:block;width:100%;text-align:left;border:none;border-radius:0;padding:8px 14px;font-size:0.78rem;color:var(--text);background:none;cursor:pointer;">📦 Save as FD Project (.fba)</button>
-        </div>
-      </div>
+      <button class="btn btn-primary" id="saveBtn">💾 Save .fba</button>
       <button class="btn btn-secondary" id="perfQuickBtn" title="Performance Mode" style="padding:9px 12px;">▶</button>
       <button class="btn btn-secondary" id="resetBtn">↺ New Song</button>
     </div>
@@ -1090,10 +519,7 @@ That saved a wretch like me"></textarea>
   <!-- OUTPUT -->
   <div class="section song-output" id="outputSection">
     <div class="print-title" id="printTitle"></div>
-    <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
-      <span class="icon" style="font-size:1rem;opacity:0.7;">♪</span>
-      <input type="text" id="songTitleInput" class="song-title-input" placeholder="Song title (click to edit)" value="">
-    </div>
+    <div class="section-title"><span class="icon">♪</span> Chord Sheet</div>
     <div class="song-meta" id="songMeta"></div>
     <div class="edit-hint" id="editHint">
       <strong>✎ Editing Chord Positions</strong><br>
@@ -1111,8 +537,12 @@ That saved a wretch like me"></textarea>
     <div class="how-it-works" id="mathExplain"></div>
   </div>
 
+  <div class="extension-banner" style="text-align:center;padding:10px 16px;margin-top:30px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-card);">
+    <span style="font-size:0.85rem;color:var(--text-dim);">⚡ <strong>One-click import</strong> — Select chords on any site, right-click, done. <a href="#" id="extensionLink" class="footer-link" target="_blank" style="font-weight:600;">Get the browser extension</a></span>
+  </div>
+
   <footer class="app-footer">
-    <p>Released by <strong>Michael Bryant</strong> | Version 2.2.2</p>
+    <p>Released by <strong>Michael Bryant</strong> | Version 2.2</p>
     <p>This work is supported by users like you. If you found this helpful, please consider <a href="https://ko-fi.com/fretboarddistillery" class="footer-link" target="_blank">leaving a tip or donating here</a>.</p>
   </footer>
 </div>
@@ -1150,15 +580,9 @@ That saved a wretch like me"></textarea>
     <label>
       <input type="checkbox" id="ppSparse"> Sparse chart
     </label>
-    <label title="Reserve extra space for browser-printed headers/footers. Turn off if you've disabled headers/footers in your browser's print dialog.">
-      <input type="checkbox" id="ppBrowserChrome" checked> Browser margins
-    </label>
     <span class="pp-info" id="ppInfo">1 page</span>
     <button class="btn btn-primary btn-sm" id="ppPrint">🖨 Print Now</button>
     <button class="btn btn-secondary btn-sm" id="ppClose">✕ Close</button>
-  </div>
-  <div class="pp-print-tip" style="max-width:860px;width:100%;margin:0 auto 10px;padding:8px 16px;background:rgba(232,168,92,0.08);border:1px solid rgba(232,168,92,0.2);border-radius:6px;font-size:0.72rem;color:#a89e90;line-height:1.5;text-align:center;">
-    <strong style="color:#e8a85c;">Print tip:</strong> In the print dialog, set <strong style="color:#e8e0d4;">Margins</strong> to <strong style="color:#e8e0d4;">None</strong> (or Minimum) and uncheck <strong style="color:#e8e0d4;">Headers and footers</strong> for best results.
   </div>
   <div id="ppPages"></div>
 </div>
@@ -1223,26 +647,17 @@ const CHORD_DB={
   'F':{f:[-1,-1,3,2,1,1],sf:1,tip:'Partial barre — skip bass'},'Fmaj7':{f:[-1,-1,3,2,1,0],sf:1,tip:'Easier than F, beautiful'},'Fadd9':{f:[-1,-1,3,2,1,3],sf:1},
   'Bb':{f:[-1,1,3,3,3,1],sf:1},'Bbmaj7':{f:[-1,1,3,2,3,1],sf:1},
   'Dm':{f:[-1,-1,0,2,3,1],sf:1},'Dm7':{f:[-1,-1,0,2,1,1],sf:1},
-  'Gm':{f:[3,5,5,3,3,3],sf:3},'Gm7':{f:[3,5,3,3,3,3],sf:3,tip:'Easier than Gm barre'},
+  'Gm':{f:[3,5,5,3,3,3],sf:3},
   'F#m':{f:[2,4,4,2,2,2],sf:1},'F#m7':{f:[2,0,2,2,2,0],sf:1,tip:'Open voicing — no barre'},
   'C#m':{f:[-1,4,6,6,5,4],sf:4},'C#m7':{f:[-1,4,2,4,0,0],sf:1,tip:'Partial shape, no barre'},
   'G#m':{f:[4,6,6,4,4,4],sf:4},'Eb':{f:[-1,-1,1,3,4,3],sf:1},
   'Ab':{f:[4,6,6,5,4,4],sf:4},'Bbm':{f:[-1,1,3,3,2,1],sf:1},
 };
-// Simplified chord alternatives — barre chord replacements and easier voicings
-const CHORD_ALT={
-  'C':{to:'Cadd9',why:'Fuller sound, very popular'},
-  'Am':{to:'Am7',why:'Lift ring finger from Am'},
-  'Em':{to:'Em7',why:'One finger — minimal movement'},
-  'Bm':{to:'Bm7',why:'Open voicing avoids barre'},
-  'F':{to:'Fmaj7',why:'No barre needed, dreamy tone'},
-  'D':{to:'Dsus2',why:'Open high E rings beautifully'},
-  'A':{to:'Asus2',why:'Lift one finger, open sound'},
-  'F#m':{to:'F#m7',why:'Open voicing — skip the barre'},
-  'B':{to:'B7',why:'Open voicing, bluesy pull'},
-  'Bb':{to:'Bbmaj7',why:'Easier partial barre shape'},
-  'C#m':{to:'C#m7',why:'Partial shape, no full barre'},
-  'Gm':{to:'Gm7',why:'Easier partial voicing'},
+const WORSHIP_ALT={
+  'C':{to:'Cadd9',why:'Fuller sound, very popular'},'Am':{to:'Am7',why:'Lift ring finger from Am'},
+  'Em':{to:'Em7',why:'One finger — minimal movement'},'Bm':{to:'Bm7',why:'Open voicing avoids barre'},
+  'F':{to:'Fmaj7',why:'No barre needed, dreamy tone'},'D':{to:'Dsus2',why:'Open high E rings beautifully'},
+  'A':{to:'Asus2',why:'Lift one finger, open sound'},'F#m':{to:'F#m7',why:'Open voicing — skip the barre'},
 };
 
 function drawChordSVG(name){
@@ -1269,8 +684,6 @@ function drawChordSVG(name){
 function isChordLine(line){
   if(!line.trim())return false;
   if(/^\s*\[.*\]\s*$/.test(line))return false;
-  // Detect chord voicing reference lines like "C  x32010" or "Am  002210" — not chord lines
-  if(/^\s*[A-G][#b]?[a-z0-9*]*\s+[x0-9]{4,6}\s*$/.test(line))return false;
   const tk=line.trim().split(/\s+/);if(!tk.length)return false;
   let cc=0;for(const t of tk)if(CHORD_RE.test(t.replace(/[()]/g,'')))cc++;
   return cc/tk.length>=0.5;
@@ -1329,37 +742,12 @@ function parseChordPro(text){
 // ============================================================
 // Clean up tab characters and excessive spacing from pasted/imported text
 function cleanSongText(text){
-  let cleaned=text;
-
-  // Strip HTML tags (from rich-text paste): <b>Em</b> → Em, <span>C</span> → C
-  cleaned=cleaned.replace(/<br\s*\/?>/gi,'\n');
-  cleaned=cleaned.replace(/<\/?(b|strong|i|em|span|div|p|font|a|u|sup|sub)[^>]*>/gi,'');
-  cleaned=cleaned.replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&nbsp;/g,' ').replace(/&#\d+;/g,'');
-
-  // Strip UG [ch]...[/ch] chord tags: [ch]Em[/ch] → Em
-  cleaned=cleaned.replace(/\[ch\](.*?)\[\/ch\]/gi,'$1');
-
-  // Strip UG [tab]...[/tab] wrapper tags
-  cleaned=cleaned.replace(/\[\/?tab\]/gi,'');
-
-  // Strip chord fingering annotations: Em(022000) → Em, C(x32010) → C
-  cleaned=cleaned.replace(/([A-G][#b]?(?:m|maj|min|dim|aug|sus|add|[0-9]|\/[A-G][#b]?)*)\([x0-9]{4,6}\)/g,'$1');
-
-  // Strip line numbers at start of lines: "1. ", "23. ", "  4. "
-  cleaned=cleaned.replace(/^[ \t]*\d+\.[ \t]+/gm,'');
-
-  // Strip leading/trailing pipe characters sometimes added by tab sites
-  cleaned=cleaned.replace(/^\||\|$/gm,'');
-
-  return cleaned.split('\n').map(line=>{
-    // Replace tabs with spaces — use 4 spaces to approximate tab stops for chord alignment
-    let l=line.replace(/\t/g,'    ');
-    // Only collapse excessive spacing on NON-chord lines (lyrics, text)
-    // Chord lines need their spacing preserved to align with lyrics below
-    if(!isChordLine(l)){
-      l=l.replace(/ {4,}/g,m=>'  '.repeat(Math.ceil(m.length/4)));
-    }
-    return l;
+  return text.split('\n').map(line=>{
+    // Replace tabs with reasonable spacing (2 spaces)
+    let cleaned=line.replace(/\t/g,'  ');
+    // Collapse runs of 4+ spaces down to 2 (but preserve intentional 2-3 space gaps)
+    cleaned=cleaned.replace(/ {4,}/g,m=>'  '.repeat(Math.ceil(m.length/4)));
+    return cleaned;
   }).join('\n');
 }
 function parseSong(text){
@@ -1512,7 +900,7 @@ function renderSongSheet(){
   for(const c of tc){
     const card=document.createElement('div');card.className='chord-card';
     const nm=document.createElement('div');nm.className='chord-card-name';nm.textContent=c;card.appendChild(nm);
-    const wa=CHORD_ALT[c];
+    const wa=WORSHIP_ALT[c];
     if(wa){const alt=document.createElement('div');alt.className='chord-card-alt';alt.textContent='→ try '+wa.to;alt.title=wa.why;card.appendChild(alt);}
     const svg=drawChordSVG(c);
     if(svg){const w=document.createElement('div');w.innerHTML=svg;card.appendChild(w);const dd=CHORD_DB[c];if(dd&&dd.tip){const tip=document.createElement('div');tip.className='chord-card-tip';tip.textContent=dd.tip;card.appendChild(tip);}}
@@ -1664,31 +1052,6 @@ function saveFBA(){
   showToast('Saved: '+a.download);
 }
 
-function saveTxt(){
-  const defaultName=(state.title||'song').replace(/[^a-zA-Z0-9_\- ]/g,'').replace(/\s+/g,'_');
-  const userInput=prompt('Save as:',defaultName);
-  if(!userInput)return;
-  const safeName=userInput.trim().replace(/[^a-zA-Z0-9_\- ]/g,'').replace(/\s+/g,'_')||'song';
-
-  // Build text content with metadata header
-  const lines=getPrintLines();
-  let txt='';
-  if(state.title)txt+=state.title+'\n';
-  txt+='Key: '+state.soundingKey;
-  if(state.capo>0)txt+='  |  Capo: '+state.capo;
-  txt+='\n\n';
-  txt+=lines.join('\n');
-
-  const blob=new Blob([txt],{type:'text/plain'});
-  const url=URL.createObjectURL(blob);
-  const a=document.createElement('a');
-  a.href=url;
-  a.download=safeName+'.txt';
-  a.click();
-  URL.revokeObjectURL(url);
-  showToast('Saved: '+a.download);
-}
-
 function loadFBA(text){
   try{
     const data=JSON.parse(text);
@@ -1703,7 +1066,6 @@ function loadFBA(text){
     state.nashvilleMode=data.nashvilleMode||false;
     state.positionEdits=data.positionEdits||{};
     state.loaded=true;
-    document.getElementById('songTitleInput').value=state.title;
     document.getElementById('controlsSection').style.display='';
     updateDisplays();renderSongSheet();
     document.getElementById('controlsSection').scrollIntoView({behavior:'smooth'});
@@ -1742,52 +1104,10 @@ document.getElementById('fileInput').addEventListener('change',async function(){
     return;
   }
 
-  // For .pro files, check if binary (ProPresenter) or text (ChordPro)
-  if(ext==='pro'){
-    const arrayBuffer=await file.arrayBuffer();
-    const bytes=new Uint8Array(arrayBuffer);
-    // Check if first 64 bytes contain non-text characters (binary detection)
-    let isBinary=false;
-    const checkLen=Math.min(bytes.length,64);
-    for(let i=0;i<checkLen;i++){
-      const b=bytes[i];
-      if(b<9||(b>13&&b<32&&b!==27))  {isBinary=true;break;}
-    }
-    if(isBinary){
-      alert('This appears to be a ProPresenter file (.pro), which uses a binary format that Fretboard Distillery cannot import directly.\n\nTo import this song, try one of these:\n• In ProPresenter, export the song as plain text or ChordPro\n• Copy the chord sheet from another source and paste it here');
-      return;
-    }
-    // Text-based .pro file — treat as ChordPro
-    const text=new TextDecoder().decode(bytes);
-    const processed=parseChordPro(text);
-    document.getElementById('songInput').value=processed;
-    document.querySelectorAll('.input-tab')[0].click();
-    showToast('ChordPro file loaded — review and click Parse');
-    return;
-  }
-
-  // Plain text / ChordPro (.txt, .cho, .chordpro, .chopro)
-  let text;
-  try{
-    text=await file.text();
-  }catch(e){
-    // Binary detection fallback for any file type
-    alert('This file could not be read as text. Please make sure it is a plain text chord sheet or ChordPro file.');
-    return;
-  }
-  // Check for binary content in any text file
-  let hasBinary=false;
-  for(let i=0;i<Math.min(text.length,128);i++){
-    const c=text.charCodeAt(i);
-    if(c<9||(c>13&&c<32&&c!==27)){hasBinary=true;break;}
-  }
-  if(hasBinary){
-    alert('This file appears to contain binary data and cannot be imported as a chord sheet.\n\nPlease use a plain text (.txt), ChordPro (.cho/.chordpro), Word (.docx), or Fretboard Distillery (.fba) file.');
-    return;
-  }
-
+  // Plain text / ChordPro
+  const text=await file.text();
   let processed=text;
-  if(ext==='cho'||ext==='chordpro'||ext==='chopro'||text.includes('{title')||text.includes('{key')){
+  if(ext==='cho'||ext==='chordpro'||text.includes('{title')||text.includes('{key')){
     processed=parseChordPro(text);
   }
   document.getElementById('songInput').value=processed;
@@ -1812,14 +1132,6 @@ document.getElementById('guideOverlay').addEventListener('click',function(e){if(
 document.getElementById('menuHowTo').addEventListener('click',()=>{menuOv.classList.remove('visible');document.getElementById('howToOverlay').classList.add('visible');});
 document.getElementById('howToClose').addEventListener('click',()=>document.getElementById('howToOverlay').classList.remove('visible'));
 document.getElementById('howToOverlay').addEventListener('click',function(e){if(e.target===this)this.classList.remove('visible');});
-
-// "How to >>" hint opens menu
-document.getElementById('howtoHint').addEventListener('click',()=>menuOv.classList.add('visible'));
-
-// Learn Guitar Basics
-document.getElementById('menuLearn').addEventListener('click',()=>{menuOv.classList.remove('visible');document.getElementById('learnOverlay').classList.add('visible');});
-document.getElementById('learnClose').addEventListener('click',()=>document.getElementById('learnOverlay').classList.remove('visible'));
-document.getElementById('learnOverlay').addEventListener('click',function(e){if(e.target===this)this.classList.remove('visible');});
 
 // Quick Performance button
 document.getElementById('perfQuickBtn').addEventListener('click',()=>{
@@ -1866,6 +1178,11 @@ function buildNNSTable(){
 }
 
 // Performance Mode
+document.getElementById('menuPerform').addEventListener('click',()=>{
+  menuOv.classList.remove('visible');
+  if(!state.loaded){showToast('Load a song first');return;}
+  openPerformanceMode();
+});
 document.getElementById('perfClose').addEventListener('click',closePerformanceMode);
 
 let perfScrollRAF=null;
@@ -2179,16 +1496,8 @@ document.getElementById('perfPlayPause').addEventListener('click',()=>{
     },1000);
   }
 });
-document.getElementById('perfSlower').addEventListener('click',()=>{
-  const step=perfSpeed<=0.5?0.02:0.1;
-  perfSpeed=Math.max(0.02,Math.round((perfSpeed-step)*100)/100);
-  updatePerfDisplay();
-});
-document.getElementById('perfFaster').addEventListener('click',()=>{
-  const step=perfSpeed<0.5?0.02:0.1;
-  perfSpeed=Math.min(1.5,Math.round((perfSpeed+step)*100)/100);
-  updatePerfDisplay();
-});
+document.getElementById('perfSlower').addEventListener('click',()=>{perfSpeed=Math.max(0.1,Math.round((perfSpeed-0.1)*10)/10);updatePerfDisplay();});
+document.getElementById('perfFaster').addEventListener('click',()=>{perfSpeed=Math.min(1.5,Math.round((perfSpeed+0.1)*10)/10);updatePerfDisplay();});
 
 // Metronome
 function startMetronome(){
@@ -2265,35 +1574,44 @@ document.querySelectorAll('.input-tab').forEach(t=>t.addEventListener('click',()
   t.classList.add('active');document.getElementById('tab-'+t.dataset.tab).classList.add('active');
 }));
 
-// Smart paste: intercept clipboard to clean up HTML from UG and other sites
-document.getElementById('songInput').addEventListener('paste',function(e){
-  // Check if clipboard has HTML content (rich text from websites)
-  const html=e.clipboardData.getData('text/html');
-  const plain=e.clipboardData.getData('text/plain');
-
-  if(html&&html.includes('<')){
-    e.preventDefault();
-    // Use the plain text version but run it through our cleaner
-    let text=plain||'';
-    // If plain text is empty or mangled, extract from HTML
-    if(!text.trim()){
-      const div=document.createElement('div');
-      div.innerHTML=html;
-      text=div.textContent||div.innerText||'';
-    }
-    text=cleanSongText(text);
-
-    // Insert at cursor position (or replace selection)
-    const ta=this;
-    const start=ta.selectionStart;
-    const end=ta.selectionEnd;
-    const before=ta.value.substring(0,start);
-    const after=ta.value.substring(end);
-    ta.value=before+text+after;
-    ta.selectionStart=ta.selectionEnd=start+text.length;
-    showToast('Pasted & cleaned — click Parse to load');
+// === Extension / URL Import Bridge ===
+(function(){
+  const params=new URLSearchParams(window.location.search);
+  const imported=params.get('song');
+  if(imported){
+    const text=cleanSongText(decodeURIComponent(imported));
+    document.getElementById('songInput').value=text;
+    window.history.replaceState({},'',window.location.pathname);
+    document.querySelectorAll('.input-tab')[0].click();
+    setTimeout(()=>{document.getElementById('parseBtn').click();},200);
   }
-  // If no HTML, let the normal paste happen (plain text) — cleanSongText runs at parse time
+})();
+
+// Paste from Clipboard
+document.getElementById('pasteBtn').addEventListener('click',async()=>{
+  try{
+    const text=await navigator.clipboard.readText();
+    if(text.trim()){
+      document.getElementById('songInput').value=cleanSongText(text);
+      document.querySelectorAll('.input-tab')[0].click();
+      showToast('Pasted from clipboard');
+    }else{
+      showToast('Clipboard is empty');
+    }
+  }catch(e){
+    // Clipboard API blocked (file://, iframe, or no permission) — fall back gracefully
+    const ta=document.getElementById('songInput');
+    document.querySelectorAll('.input-tab')[0].click();
+    ta.value='';ta.focus();
+    showToast('Press Ctrl+V (or ⌘V) to paste, then click Parse');
+  }
+});
+// Also auto-clean on manual paste into textarea
+document.getElementById('songInput').addEventListener('paste',function(e){
+  setTimeout(()=>{
+    const raw=this.value;
+    if(raw.trim()){this.value=cleanSongText(raw);}
+  },50);
 });
 
 document.getElementById('parseBtn').addEventListener('click',()=>{
@@ -2350,7 +1668,6 @@ function loadSong(text){
   state.soundingKey=noteName(noteIndex(p.key)+p.capo,prefersFlats(p.key));
   state.shapeKey=p.key;state.capo=p.capo;state.loaded=true;
   state.positionEdits={};state.editMode=false;selectedChordEl=null;
-  document.getElementById('songTitleInput').value=state.title;
   document.getElementById('controlsSection').style.display='';
   updateDisplays();renderSongSheet();
   document.getElementById('controlsSection').scrollIntoView({behavior:'smooth'});
@@ -2368,23 +1685,12 @@ document.getElementById('capoUp').addEventListener('click',()=>{if(state.capo>=1
 document.getElementById('capoDown').addEventListener('click',()=>{if(state.capo<=0)return;state.capo--;state.soundingKey=computeSoundingKey(state.shapeKey,state.capo);updateDisplays();renderSongSheet();});
 document.getElementById('nashvilleToggle').addEventListener('click',()=>{state.nashvilleMode=!state.nashvilleMode;updateDisplays();renderSongSheet();});
 document.getElementById('sparseToggle').addEventListener('click',()=>{state.sparseMode=!state.sparseMode;updateDisplays();renderSongSheet();});
-document.getElementById('songTitleInput').addEventListener('input',function(){state.title=this.value;});
 document.getElementById('editToggle').addEventListener('click',()=>{
   state.editMode=!state.editMode;
   if(!state.editMode){selectedChordEl=null;}
   updateDisplays();renderSongSheet();
 });
-// Save dropdown
-const saveDropdown=document.getElementById('saveDropdown');
-document.getElementById('saveBtn').addEventListener('click',function(e){
-  e.stopPropagation();
-  saveDropdown.style.display=saveDropdown.style.display==='none'?'block':'none';
-});
-document.getElementById('saveTxtBtn').addEventListener('click',function(){saveDropdown.style.display='none';saveTxt();});
-document.getElementById('saveFbaBtn').addEventListener('click',function(){saveDropdown.style.display='none';saveFBA();});
-document.addEventListener('click',function(e){
-  if(!document.getElementById('saveDropdownWrap').contains(e.target))saveDropdown.style.display='none';
-});
+document.getElementById('saveBtn').addEventListener('click',saveFBA);
 document.getElementById('printBtn').addEventListener('click',openPrintPreview);
 document.getElementById('ppClose').addEventListener('click',closePrintPreview);
 document.getElementById('ppPrint').addEventListener('click',()=>window.print());
@@ -2393,37 +1699,16 @@ document.getElementById('ppFont').addEventListener('change',rebuildPreview);
 document.getElementById('ppSpacing').addEventListener('change',rebuildPreview);
 document.getElementById('ppChordDiagrams').addEventListener('change',rebuildPreview);
 document.getElementById('ppSparse').addEventListener('change',rebuildPreview);
-document.getElementById('ppBrowserChrome').addEventListener('change',rebuildPreview);
 
 // ============================================================
-//  PRINT PREVIEW ENGINE (inch-based, 96 DPI)
+//  PRINT PREVIEW ENGINE
 // ============================================================
-// Letter paper: 8.5" x 11" = 816 x 1056 px at 96dpi
-// We define everything in inches, convert to px for rendering.
-// Chromium enforces ~0.4" non-printable area even with @page{margin:0}
-// and "Margins: None" selected. We always account for this so
-// preview = print output.
-const DPI=96;
-const PAPER_W=8.5, PAPER_H=11; // inches
-const MARGIN_X=0.42, MARGIN_Y=0.375; // our content padding in inches
-const PRINTER_MIN_MARGIN=0.4; // non-printable area Chromium always enforces
-const BROWSER_CHROME_H=0.5; // additional reserve when headers/footers are on
-const PAGE_W=Math.round(PAPER_W*DPI); // 816px
-const HEADER_H=42; // title + meta + border in px
+const PAGE_W=816,PAGE_H=1056; // Letter at 96dpi
+const PAGE_PAD_X=52,PAGE_PAD_Y=48;
+const CONTENT_W=PAGE_W-PAGE_PAD_X*2; // 712px
+const CONTENT_H=PAGE_H-PAGE_PAD_Y*2; // 960px
+const HEADER_H=42; // title + meta + border
 const COL_GAP=28;
-
-function getPageMetrics(){
-  const reserveChrome=document.getElementById('ppBrowserChrome').checked;
-  // Always subtract printer minimum margins; add browser chrome if toggled
-  const totalReserve=PRINTER_MIN_MARGIN+(reserveChrome?BROWSER_CHROME_H:0);
-  const usableH=PAPER_H-totalReserve;
-  const pageH=Math.round(usableH*DPI);
-  const padX=Math.round(MARGIN_X*DPI);
-  const padY=Math.round(MARGIN_Y*DPI);
-  const contentW=PAGE_W-padX*2;
-  const contentH=pageH-padY*2;
-  return{pageH,padX,padY,contentW,contentH};
-}
 
 function getPrintLines(){
   const transposed=getTransposedLines();
@@ -2464,16 +1749,13 @@ function buildUnits(lines){
   return units;
 }
 
-// Measure unit height in px given font size (in pt) and line spacing
-// CSS renders pt at 96/72 = 1.333 px per pt
+// Measure unit height in px given font size and line spacing
 function unitHeight(unit,fontSize,spacing){
-  const pxPerPt=96/72;
-  const fontPx=fontSize*pxPerPt;
-  const lh=fontPx*spacing;
-  if(unit.type==='blank')return fontPx*0.5;
-  if(unit.type==='section')return lh+fontPx*0.5; // plus top margin
-  if(unit.type==='pair')return lh*2+fontPx*0.3; // chord + lyric + margin
-  return lh+fontPx*0.15; // single line
+  const lh=fontSize*spacing;
+  if(unit.type==='blank')return fontSize*0.5;
+  if(unit.type==='section')return lh+fontSize*0.5; // plus top margin
+  if(unit.type==='pair')return lh*2+fontSize*0.3; // chord + lyric + margin
+  return lh+fontSize*0.15; // single line
 }
 
 // Measure max line width in characters
@@ -2488,10 +1770,8 @@ function maxLineChars(units){
 
 // Can two columns fit? Check if max line width fits in half the content area
 function canFitTwoCols(units,fontSize){
-  const fontPx=fontSize*(96/72);
-  const charW=fontPx*0.6; // conservative monospace char width estimate in px
-  const m=getPageMetrics();
-  const colW=(m.contentW-COL_GAP)/2;
+  const charW=fontSize*0.75; // conservative monospace char width estimate (prevents truncation)
+  const colW=(CONTENT_W-COL_GAP)/2;
   const maxChars=maxLineChars(units);
   return maxChars*charW<=colW;
 }
@@ -2522,13 +1802,13 @@ function autoFit(units){
     {cols:1,font:9,spacing:1.1},
   ];
 
-  const m=getPageMetrics();
-  const contentH=m.contentH-HEADER_H;
+  const contentH=CONTENT_H-HEADER_H;
 
   for(const cfg of configs){
     if(cfg.cols===2&&!canFitTwoCols(units,cfg.font))continue;
     const th=totalHeight(units,cfg.font,cfg.spacing);
-    const totalAvail=contentH*cfg.cols;
+    const perCol=cfg.cols===2?contentH:contentH;
+    const totalAvail=perCol*cfg.cols;
     const pages=Math.ceil(th/totalAvail);
     if(pages<=1)return{...cfg,pages:1};
   }
@@ -2537,7 +1817,8 @@ function autoFit(units){
   for(const cfg of configs){
     if(cfg.cols===2&&!canFitTwoCols(units,cfg.font))continue;
     const th=totalHeight(units,cfg.font,cfg.spacing);
-    const totalAvail=contentH*cfg.cols*2; // 2 pages
+    const perCol=cfg.cols===2?(CONTENT_H-HEADER_H):CONTENT_H-HEADER_H;
+    const totalAvail=perCol*cfg.cols*2; // 2 pages
     if(th<=totalAvail)return{...cfg,pages:2};
   }
 
@@ -2585,16 +1866,10 @@ function rebuildPreview(){
     }
     const container=document.getElementById('ppPages');
     container.innerHTML='';
-    const sm=getPageMetrics();
     const pageDiv=document.createElement('div');
     pageDiv.className='pp-page';
     pageDiv.style.fontSize=fontSize+'pt';
     pageDiv.style.lineHeight=spacing;
-    pageDiv.style.height=sm.pageH+'px';
-    pageDiv.style.maxHeight=sm.pageH+'px';
-    pageDiv.style.padding=sm.padY+'px '+sm.padX+'px';
-    pageDiv.style.boxSizing='border-box';
-    pageDiv.style.overflow='hidden';
 
     // Header
     const hdr=document.createElement('div');hdr.className='pp-header';
@@ -2644,7 +1919,6 @@ function rebuildPreview(){
 
   // Full chart mode
   const units=buildUnits(lines);
-  const m=getPageMetrics();
   const layoutVal=document.getElementById('ppLayout').value;
   let cols;
   if(layoutVal==='auto'){
@@ -2659,7 +1933,7 @@ function rebuildPreview(){
     cols=1; // fallback
   }
 
-  const contentH=m.contentH-HEADER_H;
+  const contentH=CONTENT_H-HEADER_H;
   const colH=contentH; // available height per column
 
   // Paginate: fill columns top to bottom
@@ -2719,11 +1993,6 @@ function rebuildPreview(){
     pageDiv.className='pp-page';
     pageDiv.style.fontSize=fontSize+'pt';
     pageDiv.style.lineHeight=spacing;
-    pageDiv.style.height=m.pageH+'px';
-    pageDiv.style.maxHeight=m.pageH+'px';
-    pageDiv.style.padding=m.padY+'px '+m.padX+'px';
-    pageDiv.style.boxSizing='border-box';
-    pageDiv.style.overflow='hidden';
 
     // Header on first page
     if(pi===0){
@@ -2812,7 +2081,6 @@ document.addEventListener('keydown',function(e){
     else if(document.getElementById('ppOverlay').classList.contains('visible')){closePrintPreview();}
     else if(document.getElementById('guideOverlay').classList.contains('visible')){document.getElementById('guideOverlay').classList.remove('visible');}
     else if(document.getElementById('howToOverlay').classList.contains('visible')){document.getElementById('howToOverlay').classList.remove('visible');}
-    else if(document.getElementById('learnOverlay').classList.contains('visible')){document.getElementById('learnOverlay').classList.remove('visible');}
     else if(document.getElementById('nnsOverlay').classList.contains('visible')){document.getElementById('nnsOverlay').classList.remove('visible');}
     else if(document.getElementById('menuOverlay').classList.contains('visible')){document.getElementById('menuOverlay').classList.remove('visible');}
   }
@@ -2826,6 +2094,23 @@ document.getElementById('resetBtn').addEventListener('click',()=>{
   document.getElementById('editHint').classList.remove('visible');
   updateDisplays();window.scrollTo({top:0,behavior:'smooth'});
 });
+document.getElementById('fetchBtn').addEventListener('click',async()=>{
+  const url=document.getElementById('urlInput').value.trim();if(!url)return;
+  const btn=document.getElementById('fetchBtn');btn.innerHTML='<span class="spinner"></span>...';btn.disabled=true;
+  const errEl=document.getElementById('urlError');errEl.style.display='none';
+  try{
+    const r=await fetch(url);
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    const t=await r.text();const p=new DOMParser();const d=p.parseFromString(t,'text/html');
+    const pre=d.querySelector('pre,.js-store,.ugm-b-tab,[class*="Tablature"],[class*="chord"]');
+    if(pre){document.getElementById('songInput').value=pre.textContent;document.querySelectorAll('.input-tab')[0].click();errEl.style.display='none';}
+    else{errEl.innerHTML='<strong>No chord data found</strong> on that page. The site may use JavaScript rendering that blocks extraction. Try copying the chord sheet directly and pasting it in the Paste tab.';errEl.style.display='block';}
+  }catch(e){
+    errEl.innerHTML='<strong>Fetch failed:</strong> '+e.message+'. Most tab sites (Ultimate Guitar, etc.) block direct browser access. Copy the chord sheet from the site and paste it in the Paste tab instead.';errEl.style.display='block';
+  }
+  btn.innerHTML='Fetch';btn.disabled=false;
+});
+
 // Deselect chord when clicking outside
 document.getElementById('songSheet').addEventListener('click',function(e){
   if(!e.target.classList.contains('chord-token')&&selectedChordEl){
